@@ -215,8 +215,8 @@ export default function App() {
           
           {/* Logo & Brand */}
           <div className="flex items-center gap-3 cursor-pointer" onClick={() => navigateTo('home')}>
-            <div className="w-12 h-12 bg-[#0B1F3A] rounded-lg p-1.5 flex items-center justify-center shadow-md">
-              <img src="/public/assets/aistudio/Logo_7e369a1c.png" alt="Modern Blue Horizon Logo" className="w-full h-full object-contain filter brightness-125" />
+            <div className="w-14 h-14 bg-white rounded-lg p-1 flex items-center justify-center shadow-md border border-slate-100">
+              <img src="/public/assets/aistudio/Logo_25b5a3e9.png" alt="Modern Blue Horizon Logo" className="w-full h-full object-contain" />
             </div>
             <div>
               <div className="font-bold text-base sm:text-lg tracking-tight text-[#0B1F3A] leading-tight">
@@ -1147,8 +1147,8 @@ export default function App() {
             
             <div className="space-y-4">
               <div className="flex items-center gap-3">
-                <div className="w-10 h-10 bg-white/10 rounded-lg p-1.5 flex items-center justify-center">
-                  <img src="/public/assets/aistudio/Logo_7e369a1c.png" alt="Logo" className="w-full h-full object-contain filter brightness-125" />
+                <div className="w-10 h-10 bg-white rounded-lg p-1 flex items-center justify-center">
+                  <img src="/public/assets/aistudio/Logo_25b5a3e9.png" alt="Logo" className="w-full h-full object-contain" />
                 </div>
                 <div>
                   <div className="font-bold text-base leading-tight">Modern Blue Horizon</div>
@@ -1270,8 +1270,8 @@ export default function App() {
             </button>
 
             <div className="text-center mb-6">
-              <div className="w-16 h-16 bg-[#0B1F3A] text-white rounded-2xl mx-auto flex items-center justify-center mb-4 p-2">
-                <img src="/public/assets/aistudio/Logo_7e369a1c.png" alt="Logo" className="w-full h-full object-contain filter brightness-125" />
+              <div className="w-16 h-16 bg-white rounded-2xl mx-auto flex items-center justify-center mb-4 p-1 border border-slate-200 shadow-sm">
+                <img src="/public/assets/aistudio/Logo_25b5a3e9.png" alt="Logo" className="w-full h-full object-contain" />
               </div>
               <h2 className="text-2xl font-bold text-[#0B1F3A]">Capability Statement</h2>
               <p className="text-xs text-[#0284C7] font-semibold mt-1">Modern Blue Horizon International LLC | الأفق الأزرق العالمية الحديثة ش. م. م.</p>

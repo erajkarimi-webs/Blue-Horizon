@@ -5,8 +5,8 @@
   "assets": [
     {
       "id": "logo",
-      "path": "/public/assets/aistudio/Logo_7e369a1c.png",
-      "relativePath": "assets/aistudio/Logo_7e369a1c.png",
+      "path": "/public/assets/aistudio/Logo_25b5a3e9.png",
+      "relativePath": "assets/aistudio/Logo_25b5a3e9.png",
       "description": "Company Official Logo with Arabic and English typography"
     },
     {
@@ -76,25 +76,25 @@
       "description": "Lakson Tower 30-Storey Mixed-Use Development (Tehran District 22)"
     },
     {
-      "id": "project_6",
+      id: "project_6",
       "path": "/public/assets/aistudio/Project_picture_6_32bbf39c.jpeg",
       "relativePath": "assets/aistudio/Project_picture_6_32bbf39c.jpeg",
       "description": "Structural Steel & Concrete Core Framing (High-Rise)"
     },
     {
-      "id": "project_7",
+      id: "project_7",
       "path": "/public/assets/aistudio/Project_picture_7_79b046b4.jpeg",
       "relativePath": "assets/aistudio/Project_picture_7_79b046b4.jpeg",
       "description": "Advanced Formwork & Seismic Core Erection"
     },
     {
-      "id": "project_8",
+      id: "project_8",
       "path": "/public/assets/aistudio/Project_picture_8_9793c0ba.jpeg",
       "relativePath": "assets/aistudio/Project_picture_8_9793c0ba.jpeg",
       "description": "Cylindrical Architectural Core & Facade Engineering"
     },
     {
-      "id": "project_9",
+      id: "project_9",
       "path": "/public/assets/aistudio/Project_picture_9_426778ea.jpeg",
       "relativePath": "assets/aistudio/Project_picture_9_426778ea.jpeg",
       "description": "Lakson Tower Complete Architectural Exterior View"
