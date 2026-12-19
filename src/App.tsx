@@ -57,7 +57,7 @@ export default function App() {
       location: 'Tehran District 22, Persian Gulf Region',
       client: 'Private Real Estate Developers',
       description: 'Landmark 30-storey mixed-use tower engineered with high-performance 50 MPa concrete core, seismic-resistant moment frames, and advanced BMS energy management.',
-      image: '/public/assets/aistudio/Project_picture_5_c9a74ea0.jpeg',
+      image: '/assets/aistudio/Project_picture_5_c9a74ea0.jpeg',
       stats: '30 Storeys | 50 MPa Concrete Core | 15% BMS Savings'
     },
     {
@@ -67,7 +67,7 @@ export default function App() {
       location: 'Sultanate of Oman',
       client: 'Ministry of Regional Municipalities & Water Resources / TRC',
       description: 'Comprehensive Probable Maximum Flood (PMF) and dam safety review for the 100 Million Cubic Meter (MCM) concrete gravity dam utilizing HEC-RAS 2D and advanced hydrodynamic modeling.',
-      image: '/public/assets/aistudio/image_ffa3dde9.png',
+      image: '/assets/aistudio/image_ffa3dde9.png',
       stats: '100 MCM Reservoir | Advanced PMF Hydrodynamics'
     },
     {
@@ -77,7 +77,7 @@ export default function App() {
       location: 'Kirkuk, Iraq',
       client: 'Municipal Infrastructure Directorate',
       description: 'Master engineering and hydraulic design for a 2,000 km² urban catchment stormwater drainage and combined sewer network utilizing SWMM and SewerCAD.',
-      image: '/public/assets/aistudio/Wastewater_Treatment_Packages_by_Aldhafer_14a29216.jpg',
+      image: '/assets/aistudio/Wastewater_Treatment_Packages_by_Aldhafer_14a29216.jpg',
       stats: '2,000 km² Catchment | SWMM / SewerCAD Integrated'
     },
     {
@@ -87,7 +87,7 @@ export default function App() {
       location: 'Tehran, Iran',
       client: 'Commercial Real Estate Consortium',
       description: 'Landmark large shopping mall and commercial complex featuring executive atriums, retail gallerias, and high-performance structural finishing delivered by Modern Blue Horizon.',
-      image: '/public/assets/aistudio/Project_picture_1_3824bd15.jpeg',
+      image: '/assets/aistudio/image_0f9b51e4.png',
       stats: 'Multi-Storey Retail & Commercial Galleria | Executive Atrium'
     },
     {
@@ -97,7 +97,7 @@ export default function App() {
       location: 'Tehran, Persian Gulf Region',
       client: 'Commercial Property Consortia',
       description: 'Structural engineering design and construction supervision for Farzanegan Tower (21 storeys, 128 residential/commercial units) and Alvand commercial complexes.',
-      image: '/public/assets/aistudio/Project_picture_8_9793c0ba.jpeg',
+      image: '/assets/aistudio/Project_picture_8_9793c0ba.jpeg',
       stats: '21 Storeys | 128 Units | Strict Seismic Compliance'
     },
     {
@@ -107,7 +107,7 @@ export default function App() {
       location: 'Karkheh Basin, Persian Gulf Catchment',
       client: 'Regional Water Authority',
       description: 'Multi-objective hydro-economic reservoir operation optimization across 42 cascading dams (~3,000 MCM storage capacity) using GAMS and Python optimization algorithms.',
-      image: '/public/assets/aistudio/Watershed_and_river_flowing_to_86f52750_2K_99a1f83b.jpg',
+      image: '/assets/aistudio/Watershed_and_river_flowing_to_86f52750_2K_99a1f83b.jpg',
       stats: '42 Dams | ~3,000 MCM Storage | GAMS / Python Model'
     },
     {
@@ -117,7 +117,7 @@ export default function App() {
       location: 'Tehran & Regional Health Corridors',
       client: 'Tipico, Barakat & Behfar Affiliates',
       description: 'Specialized HVAC, cleanroom airflow dynamics, and structural validation for GMP/GSP pharmaceutical manufacturing plants complying with international regulatory standards.',
-      image: '/public/assets/aistudio/image_d858e144.png',
+      image: '/assets/aistudio/image_d858e144.png',
       stats: 'ISO Class Cleanrooms | HVAC & BMS Integration'
     },
     {
@@ -127,7 +127,7 @@ export default function App() {
       location: 'Chitgar Lake District, Persian Gulf Region',
       client: 'Urban Development Investment Board',
       description: 'Architectural and structural engineering for premium commercial atriums, retail promenades, and high-rise structural skeletons with integrated safety systems.',
-      image: '/public/assets/aistudio/Project_picture_6_32bbf39c.jpeg',
+      image: '/assets/aistudio/Project_picture_6_32bbf39c.jpeg',
       stats: 'Twin Towers | High-Performance Glazing & Steel Core'
     }
   ];
@@ -216,7 +216,7 @@ export default function App() {
           {/* Logo & Brand */}
           <div className="flex items-center gap-3 cursor-pointer" onClick={() => navigateTo('home')}>
             <div className="w-14 h-14 bg-white rounded-lg p-1 flex items-center justify-center shadow-md border border-slate-100">
-              <img src="/public/assets/aistudio/Logo_25b5a3e9.png" alt="Modern Blue Horizon Logo" className="w-full h-full object-contain" />
+              <img src="/assets/aistudio/Logo_25b5a3e9.png" alt="Modern Blue Horizon Logo" className="w-full h-full object-contain" />
             </div>
             <div>
               <div className="font-bold text-base sm:text-lg tracking-tight text-[#0B1F3A] leading-tight">
@@ -339,7 +339,7 @@ export default function App() {
           <div>
             {/* Hero Section */}
             <section className="relative bg-[#0B1F3A] text-white overflow-hidden py-24 lg:py-32">
-              <div className="absolute inset-0 opacity-25 mix-blend-luminosity bg-cover bg-center" style={{ backgroundImage: `url('/public/assets/aistudio/Project_picture_5_c9a74ea0.jpeg')` }}></div>
+              <div className="absolute inset-0 opacity-25 mix-blend-luminosity bg-cover bg-center" style={{ backgroundImage: `url('/assets/aistudio/Project_picture_5_c9a74ea0.jpeg')` }}></div>
               <div className="absolute inset-0 bg-gradient-to-r from-[#0B1F3A] via-[#0B1F3A]/90 to-transparent"></div>
               
               <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -445,12 +445,12 @@ export default function App() {
                   
                   <div className="grid grid-cols-2 gap-4">
                     <div className="space-y-4">
-                      <img src="/public/assets/aistudio/Project_picture_5_c9a74ea0.jpeg" alt="Lakson Tower" className="rounded-2xl shadow-lg object-cover h-64 w-full" />
-                      <img src="/public/assets/aistudio/Watershed_and_river_flowing_to_86f52750_2K_99a1f83b.jpg" alt="Watershed" className="rounded-2xl shadow-lg object-cover h-48 w-full" />
+                      <img src="/assets/aistudio/Project_picture_5_c9a74ea0.jpeg" alt="Lakson Tower" className="rounded-2xl shadow-lg object-cover h-64 w-full" />
+                      <img src="/assets/aistudio/Watershed_and_river_flowing_to_86f52750_2K_99a1f83b.jpg" alt="Watershed" className="rounded-2xl shadow-lg object-cover h-48 w-full" />
                     </div>
                     <div className="space-y-4 pt-8">
-                      <img src="/public/assets/aistudio/image_ffa3dde9.png" alt="Wadi Dayqah Dam" className="rounded-2xl shadow-lg object-cover h-48 w-full" />
-                      <img src="/public/assets/aistudio/Project_picture_1_3824bd15.jpeg" alt="Shopping Mall Complex" className="rounded-2xl shadow-lg object-cover h-64 w-full" />
+                      <img src="/assets/aistudio/image_ffa3dde9.png" alt="Wadi Dayqah Dam" className="rounded-2xl shadow-lg object-cover h-48 w-full" />
+                      <img src="/assets/aistudio/image_0f9b51e4.png" alt="Shopping Mall Complex" className="rounded-2xl shadow-lg object-cover h-64 w-full" />
                     </div>
                   </div>
                 </div>
@@ -577,7 +577,7 @@ export default function App() {
                   <div className="bg-white rounded-2xl overflow-hidden shadow-md border border-slate-200 flex flex-col">
                     <div className="h-72 overflow-hidden bg-slate-100 relative">
                       <img 
-                        src="/public/assets/aistudio/Akbar_New_Picture_2024_383e300d.jpg" 
+                        src="/assets/aistudio/Akbar_New_Picture_2024_383e300d.jpg" 
                         alt="Dr. Akbar Karimi" 
                         className="w-full h-full object-cover object-top"
                       />
@@ -607,7 +607,7 @@ export default function App() {
                   <div className="bg-white rounded-2xl overflow-hidden shadow-md border border-slate-200 flex flex-col">
                     <div className="h-72 overflow-hidden bg-slate-100 relative">
                       <img 
-                        src="/public/assets/aistudio/Eng_Ataollahi_b35e00b7.jpeg" 
+                        src="/assets/aistudio/Eng_Ataollahi_b35e00b7.jpeg" 
                         alt="Eng. Alireza Ataollahi" 
                         className="w-full h-full object-cover object-top"
                       />
@@ -638,7 +638,7 @@ export default function App() {
                   <div className="bg-white rounded-2xl overflow-hidden shadow-md border border-slate-200 flex flex-col">
                     <div className="h-72 overflow-hidden bg-slate-100 relative">
                       <img 
-                        src="/public/assets/aistudio/Eng_Arasteh_7ea6b61f.jpeg" 
+                        src="/assets/aistudio/Eng_Arasteh_7ea6b61f.jpeg" 
                         alt="Dr. Gholamhossein Arasteh" 
                         className="w-full h-full object-cover object-top"
                       />
@@ -746,7 +746,7 @@ export default function App() {
                         </div>
                       </div>
                       <div>
-                        <img src="/public/assets/aistudio/Project_picture_2_6b4bccfa.jpeg" alt="Industrial Technology" className="rounded-2xl shadow-lg w-full h-80 object-cover" />
+                        <img src="/assets/aistudio/Project_picture_2_6b4bccfa.jpeg" alt="Industrial Technology" className="rounded-2xl shadow-lg w-full h-80 object-cover" />
                       </div>
                     </div>
                   </div>
@@ -787,7 +787,7 @@ export default function App() {
                         </div>
                       </div>
                       <div>
-                        <img src="/public/assets/aistudio/Wastewater_Treatment_Packages_by_Aldhafer_14a29216.jpg" alt="Wastewater treatment packages" className="rounded-2xl shadow-lg w-full h-80 object-cover" />
+                        <img src="/assets/aistudio/Wastewater_Treatment_Packages_by_Aldhafer_14a29216.jpg" alt="Wastewater treatment packages" className="rounded-2xl shadow-lg w-full h-80 object-cover" />
                       </div>
                     </div>
                   </div>
@@ -828,7 +828,7 @@ export default function App() {
                         </div>
                       </div>
                       <div>
-                        <img src="/public/assets/aistudio/Watershed_and_river_flowing_to_86f52750_2K_99a1f83b.jpg" alt="Watershed consulting" className="rounded-2xl shadow-lg w-full h-80 object-cover" />
+                        <img src="/assets/aistudio/Watershed_and_river_flowing_to_86f52750_2K_99a1f83b.jpg" alt="Watershed consulting" className="rounded-2xl shadow-lg w-full h-80 object-cover" />
                       </div>
                     </div>
                   </div>
@@ -1148,7 +1148,7 @@ export default function App() {
             <div className="space-y-4">
               <div className="flex items-center gap-3">
                 <div className="w-10 h-10 bg-white rounded-lg p-1 flex items-center justify-center">
-                  <img src="/public/assets/aistudio/Logo_25b5a3e9.png" alt="Logo" className="w-full h-full object-contain" />
+                  <img src="/assets/aistudio/Logo_25b5a3e9.png" alt="Logo" className="w-full h-full object-contain" />
                 </div>
                 <div>
                   <div className="font-bold text-base leading-tight">Modern Blue Horizon</div>
@@ -1271,7 +1271,7 @@ export default function App() {
 
             <div className="text-center mb-6">
               <div className="w-16 h-16 bg-white rounded-2xl mx-auto flex items-center justify-center mb-4 p-1 border border-slate-200 shadow-sm">
-                <img src="/public/assets/aistudio/Logo_25b5a3e9.png" alt="Logo" className="w-full h-full object-contain" />
+                <img src="/assets/aistudio/Logo_25b5a3e9.png" alt="Logo" className="w-full h-full object-contain" />
               </div>
               <h2 className="text-2xl font-bold text-[#0B1F3A]">Capability Statement</h2>
               <p className="text-xs text-[#0284C7] font-semibold mt-1">Modern Blue Horizon International LLC | الأفق الأزرق العالمية الحديثة ش. م. م.</p>

@@ -1,103 +1,109 @@
 {
   "company": "Modern Blue Horizon International LLC",
   "arabicName": "الأفق الأزرق العالمية الحديثة ش. م. م.",
-  "generatedAt": "2026-12-18",
+  "generatedAt": "2026-12-19",
   "assets": [
     {
       "id": "logo",
-      "path": "/public/assets/aistudio/Logo_25b5a3e9.png",
+      "path": "/assets/aistudio/Logo_25b5a3e9.png",
       "relativePath": "assets/aistudio/Logo_25b5a3e9.png",
       "description": "Company Official Logo with Arabic and English typography"
     },
     {
       "id": "gmp_cleanroom",
-      "path": "/public/assets/aistudio/image_d858e144.png",
+      "path": "/assets/aistudio/image_d858e144.png",
       "relativePath": "assets/aistudio/image_d858e144.png",
       "description": "GMP/GSP Pharmaceutical Cleanroom Facilities"
     },
     {
       "id": "wadi_dayqah_dam",
-      "path": "/public/assets/aistudio/image_ffa3dde9.png",
+      "path": "/assets/aistudio/image_ffa3dde9.png",
       "relativePath": "assets/aistudio/image_ffa3dde9.png",
       "description": "Wadi Dayqah Dam (100 MCM) in Sultanate of Oman"
     },
     {
       "id": "director_akbar",
-      "path": "/public/assets/aistudio/Akbar_New_Picture_2024_383e300d.jpg",
+      "path": "/assets/aistudio/Akbar_New_Picture_2024_383e300d.jpg",
       "relativePath": "assets/aistudio/Akbar_New_Picture_2024_383e300d.jpg",
       "description": "Dr. Akbar Karimi - Director, Water Resources & Technical Advisory"
     },
     {
       "id": "director_ataollahi",
-      "path": "/public/assets/aistudio/Eng_Ataollahi_b35e00b7.jpeg",
+      "path": "/assets/aistudio/Eng_Ataollahi_b35e00b7.jpeg",
       "relativePath": "assets/aistudio/Eng_Ataollahi_b35e00b7.jpeg",
       "description": "Eng. Alireza Ataollahi - Director, Water & Wastewater Infrastructure"
     },
     {
       "id": "director_arasteh",
-      "path": "/public/assets/aistudio/Eng_Arasteh_7ea6b61f.jpeg",
+      "path": "/assets/aistudio/Eng_Arasteh_7ea6b61f.jpeg",
       "relativePath": "assets/aistudio/Eng_Arasteh_7ea6b61f.jpeg",
       "description": "Dr. Gholamhossein Arasteh - Director, Structural Engineering & Construction"
     },
     {
       "id": "wastewater_pkg",
-      "path": "/public/assets/aistudio/Wastewater_Treatment_Packages_by_Aldhafer_14a29216.jpg",
+      "path": "/assets/aistudio/Wastewater_Treatment_Packages_by_Aldhafer_14a29216.jpg",
       "relativePath": "assets/aistudio/Wastewater_Treatment_Packages_by_Aldhafer_14a29216.jpg",
       "description": "Wastewater Treatment & Industrial Environmental Systems"
     },
     {
       "id": "project_1",
-      "path": "/public/assets/aistudio/Project_picture_1_3824bd15.jpeg",
+      "path": "/assets/aistudio/Project_picture_1_3824bd15.jpeg",
       "relativePath": "assets/aistudio/Project_picture_1_3824bd15.jpeg",
       "description": "High-Rise Tower Night Illumination & Structural Finish"
     },
     {
       "id": "project_2",
-      "path": "/public/assets/aistudio/Project_picture_2_6b4bccfa.jpeg",
+      "path": "/assets/aistudio/Project_picture_2_6b4bccfa.jpeg",
       "relativePath": "assets/aistudio/Project_picture_2_6b4bccfa.jpeg",
       "description": "Commercial Atrium & Premium Interior Infrastructure"
     },
     {
       "id": "project_3",
-      "path": "/public/assets/aistudio/Project_picture_3_9defb07f.jpeg",
+      "path": "/assets/aistudio/Project_picture_3_9defb07f.jpeg",
       "relativePath": "assets/aistudio/Project_picture_3_9defb07f.jpeg",
       "description": "Commercial Complex Lobby & Retail Corridor"
     },
     {
       "id": "project_4",
-      "path": "/public/assets/aistudio/Project_picture_4_29900602.jpeg",
+      "path": "/assets/aistudio/Project_picture_4_29900602.jpeg",
       "relativePath": "assets/aistudio/Project_picture_4_29900602.jpeg",
       "description": "Shopping Galleria Escort & Marble Finishes"
     },
     {
       "id": "project_5",
-      "path": "/public/assets/aistudio/Project_picture_5_c9a74ea0.jpeg",
+      "path": "/assets/aistudio/Project_picture_5_c9a74ea0.jpeg",
       "relativePath": "assets/aistudio/Project_picture_5_c9a74ea0.jpeg",
       "description": "Lakson Tower 30-Storey Mixed-Use Development (Tehran District 22)"
     },
     {
       id: "project_6",
-      "path": "/public/assets/aistudio/Project_picture_6_32bbf39c.jpeg",
+      "path": "/assets/aistudio/Project_picture_6_32bbf39c.jpeg",
       "relativePath": "assets/aistudio/Project_picture_6_32bbf39c.jpeg",
       "description": "Structural Steel & Concrete Core Framing (High-Rise)"
     },
     {
       id: "project_7",
-      "path": "/public/assets/aistudio/Project_picture_7_79b046b4.jpeg",
+      "path": "/assets/aistudio/Project_picture_7_79b046b4.jpeg",
       "relativePath": "assets/aistudio/Project_picture_7_79b046b4.jpeg",
       "description": "Advanced Formwork & Seismic Core Erection"
     },
     {
       id: "project_8",
-      "path": "/public/assets/aistudio/Project_picture_8_9793c0ba.jpeg",
+      "path": "/assets/aistudio/Project_picture_8_9793c0ba.jpeg",
       "relativePath": "assets/aistudio/Project_picture_8_9793c0ba.jpeg",
       "description": "Cylindrical Architectural Core & Facade Engineering"
     },
     {
       id: "project_9",
-      "path": "/public/assets/aistudio/Project_picture_9_426778ea.jpeg",
+      "path": "/assets/aistudio/Project_picture_9_426778ea.jpeg",
       "relativePath": "assets/aistudio/Project_picture_9_426778ea.jpeg",
       "description": "Lakson Tower Complete Architectural Exterior View"
+    },
+    {
+      id: "watershed",
+      "path": "/assets/aistudio/Watershed_and_river_flowing_to_86f52750_2K_99a1f83b.jpg",
+      "relativePath": "assets/aistudio/Watershed_and_river_flowing_to_86f52750_2K_99a1f83b.jpg",
+      "description": "Watershed and river flowing model"
     }
   ]
 }
