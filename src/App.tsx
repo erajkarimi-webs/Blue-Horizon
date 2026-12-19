@@ -87,7 +87,7 @@ export default function App() {
       location: 'Tehran, Iran',
       client: 'Commercial Real Estate Consortium',
       description: 'Landmark large shopping mall and commercial complex featuring executive atriums, retail gallerias, and high-performance structural finishing delivered by Modern Blue Horizon.',
-      image: '/assets/aistudio/image_0f9b51e4.png',
+      image: '/assets/aistudio/WhatsApp_Image_2026-09-07_at_12.06.46_AM__2__13b749a6.jpeg',
       stats: 'Multi-Storey Retail & Commercial Galleria | Executive Atrium'
     },
     {
@@ -450,7 +450,7 @@ export default function App() {
                     </div>
                     <div className="space-y-4 pt-8">
                       <img src="/assets/aistudio/image_ffa3dde9.png" alt="Wadi Dayqah Dam" className="rounded-2xl shadow-lg object-cover h-48 w-full" />
-                      <img src="/assets/aistudio/image_0f9b51e4.png" alt="Shopping Mall Complex" className="rounded-2xl shadow-lg object-cover h-64 w-full" />
+                      <img src="/assets/aistudio/WhatsApp_Image_2026-09-07_at_12.06.46_AM__2__13b749a6.jpeg" alt="Shopping Mall Complex" className="rounded-2xl shadow-lg object-cover h-64 w-full" />
                     </div>
                   </div>
                 </div>
